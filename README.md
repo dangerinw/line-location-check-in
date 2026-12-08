@@ -1,5 +1,6 @@
 # UDCH Check-in App — LINE LIFF + GPS Geofencing
 
+[![Live Demo](https://img.shields.io/badge/Live%20Demo-GitHub%20Pages-222222?logo=githubpages&logoColor=white)](https://dangerinw.github.io/line-location-check-in/)
 [![React](https://img.shields.io/badge/React-19-61DAFB?logo=react&logoColor=white)](https://react.dev/)
 [![LINE LIFF](https://img.shields.io/badge/LINE-LIFF%20SDK-00C300?logo=line&logoColor=white)](https://developers.line.biz/en/docs/liff/overview/)
 [![Leaflet](https://img.shields.io/badge/Leaflet-OpenStreetMap-199900?logo=leaflet&logoColor=white)](https://leafletjs.com/)
@@ -8,6 +9,9 @@
 [![MySQL](https://img.shields.io/badge/MySQL-Database-4479A1?logo=mysql&logoColor=white)](https://www.mysql.com/)
 
 ระบบบันทึกเวลาเข้า-ออกงานผ่าน **LINE LIFF** ร่วมกับการตรวจสอบพิกัด **GPS (Geofencing)** ในรัศมีที่กำหนด พร้อมแผนที่โต้ตอบแบบเรียลไทม์ และระบบแจ้งเตือนผลการลงเวลาผ่าน **LINE Messaging API**
+
+> **Live Demo:** https://dangerinw.github.io/line-location-check-in/  
+> *(หน้า Demo ทำงานใน Interactive Demo Mode — สามารถสลับจำลองพิกัดอยู่ในพื้นที่ / นอกพื้นที่, เลือกเวร และดูตัวอย่าง LINE Bot Push Notification ได้ทันทีโดยไม่ต้องเชื่อมต่อ LINE App หรือฐานข้อมูลจริง)*
 
 ---
 
