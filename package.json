@@ -1,0 +1,49 @@
+{
+  "name": "check-in-app",
+  "version": "0.1.0",
+  "private": true,
+  "dependencies": {
+    "@line/liff": "^2.25.1",
+    "babel-loader": "^8.1.0",
+    "bootstrap": "^5.3.3",
+    "cra-template": "1.2.0",
+    "leaflet": "^1.9.4",
+    "react": "^19.1.0",
+    "react-dom": "^19.1.0",
+    "react-geolocated": "^4.3.0",
+    "react-leaflet": "^5.0.0",
+    "react-scripts": "^5.0.1",
+    "web-vitals": "^4.2.4"
+  },
+  "scripts": {
+    "start": "react-scripts start",
+    "build": "react-scripts build",
+    "test": "react-scripts test",
+    "eject": "react-scripts eject"
+  },
+  "eslintConfig": {
+    "extends": [
+      "react-app",
+      "react-app/jest"
+    ]
+  },
+  "browserslist": {
+    "production": [
+      ">0.2%",
+      "not dead",
+      "not op_mini all"
+    ],
+    "development": [
+      "last 1 chrome version",
+      "last 1 firefox version",
+      "last 1 safari version"
+    ]
+  },
+  "proxy": "https://time.udch.work/",
+  "devDependencies": {
+    "@babel/plugin-proposal-optional-chaining": "^7.21.0",
+    "@babel/preset-env": "^7.26.9",
+    "@babel/preset-react": "^7.26.3",
+    "webpack": "^4.42.0"
+  }
+}
